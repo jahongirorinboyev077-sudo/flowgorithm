@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="otush"/>
+        <attribute name="authors" value="IT_PARK"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 04:03:01 Abetdankeyin"/>
+        <attribute name="created" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0yNjswMzo1MDozOSBBYmV0ZGFua2V5aW47MzM5Mw=="/>
+        <attribute name="edited" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0yNjswNDowMzowMSBBYmV0ZGFua2V5aW47MTszNDg5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="narx" type="Integer" array="False" size=""/>
+            <declare name="masofa" type="Real" array="False" size=""/>
+            <output expression="&quot;sovdani kirit&quot;" newline="True"/>
+            <input variable="narx"/>
+            <output expression="&quot;masofani kiriting&quot;" newline="True"/>
+            <input variable="masofa"/>
+            <if expression="narx &gt;=890 and masofa &gt;=50">
+                <then>
+                    <output expression="&quot;ertanga borodi sot 10loro&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;yo'q vajingni olib get&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
