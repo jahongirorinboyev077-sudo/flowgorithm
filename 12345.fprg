@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="12345"/>
+        <attribute name="authors" value="IT_PARK"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 03:30:36 Abetdankeyin"/>
+        <attribute name="created" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0yNjswMzoxMToyMCBBYmV0ZGFua2V5aW47MzM4MA=="/>
+        <attribute name="edited" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0yNjswMzozMDozNiBBYmV0ZGFua2V5aW47MTszNDk2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ball" type="Integer" array="False" size=""/>
+            <declare name="davomad" type="Integer" array="False" size=""/>
+            <output expression="&quot;balingizni kiriting&quot;" newline="True"/>
+            <input variable="ball"/>
+            <output expression="&quot;davomatingizni kiriting&quot;" newline="True"/>
+            <input variable="davomad"/>
+            <if expression="ball &gt;=85 and davomad &gt;=80">
+                <then>
+                    <output expression="&quot;o'tdingiz&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;you failed&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

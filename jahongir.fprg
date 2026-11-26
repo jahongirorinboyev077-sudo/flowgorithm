@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="jahongir"/>
+        <attribute name="authors" value="IT_PARK"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-19 04:16:19 Abetdankeyin"/>
+        <attribute name="created" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0xOTswMzo1OToyNSBBYmV0ZGFua2V5aW47MzM5OQ=="/>
+        <attribute name="edited" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0xOTswNDoxNjoxOSBBYmV0ZGFua2V5aW47MTszNTA0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="narx" type="Integer" array="False" size=""/>
+            <declare name="soni" type="Integer" array="False" size=""/>
+            <declare name="jami" type="Integer" array="False" size=""/>
+            <output expression="&quot;bitta mahsulot narxini kiriting&quot;" newline="True"/>
+            <input variable="narx"/>
+            <output expression="&quot;mahsulot sonini kiriting&quot;" newline="True"/>
+            <input variable="soni"/>
+            <assign variable="jami" expression="narx*soni"/>
+            <output expression="&quot;umumiy xarid summasi&quot;" newline="True"/>
+            <output expression="jami" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

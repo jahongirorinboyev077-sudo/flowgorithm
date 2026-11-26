@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="0909"/>
+        <attribute name="authors" value="IT_PARK"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 03:42:56 Abetdankeyin"/>
+        <attribute name="created" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0yNjswMzozMTozNCBBYmV0ZGFua2V5aW47MzM4Nw=="/>
+        <attribute name="edited" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0yNjswMzo0Mjo1NiBBYmV0ZGFua2V5aW47MTszNTAx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ism" type="String" array="False" size=""/>
+            <declare name="yosh" type="Integer" array="False" size=""/>
+            <declare name="boyi" type="Real" array="False" size=""/>
+            <declare name="ball" type="Integer" array="False" size=""/>
+            <output expression="&quot;ismingizni kiriting&quot;" newline="True"/>
+            <input variable="ism"/>
+            <output expression="&quot;yoshingizni kiriting&quot;" newline="True"/>
+            <input variable="yosh"/>
+            <output expression="&quot;boyingizni kiriting&quot;" newline="True"/>
+            <input variable="boyi"/>
+            <output expression="&quot;ballingizni kiriting&quot;" newline="True"/>
+            <input variable="ball"/>
+            <if expression="ball &gt;=97">
+                <then>
+                    <output expression="&quot;o'tdingiz&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;o'tmadingiz&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
