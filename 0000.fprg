@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="0000"/>
+        <attribute name="authors" value="IT_PARK"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-28 05:05:40 Abetdankeyin"/>
+        <attribute name="created" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0yODswNDo0NjoyMyBBYmV0ZGFua2V5aW47MzM5NA=="/>
+        <attribute name="edited" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0yODswNTowNTo0MCBBYmV0ZGFua2V5aW47MTszNDk3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ism" type="String" array="False" size=""/>
+            <declare name="familiya" type="String" array="False" size=""/>
+            <declare name="shaxar" type="String" array="False" size=""/>
+            <declare name="soni" type="Integer" array="False" size=""/>
+            <declare name="ogirligi" type="Real" array="False" size=""/>
+            <output expression="&quot;ism&quot;" newline="True"/>
+            <input variable="ism"/>
+            <output expression="&quot;familiyasi&quot;" newline="True"/>
+            <input variable="familiya"/>
+            <output expression="&quot;boradigan shahar&quot;" newline="True"/>
+            <input variable="shaxar"/>
+            <output expression="&quot;yuk soni&quot;" newline="True"/>
+            <input variable="soni"/>
+            <output expression="&quot;yuk ogirligi&quot;" newline="True"/>
+            <input variable="ogirligi"/>
+            <if expression="ogirligi &lt;=23">
+                <then>
+                    <output expression="&quot;mut borodi&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;pulo borodi&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

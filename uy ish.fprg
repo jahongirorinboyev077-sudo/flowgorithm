@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="uy ish"/>
+        <attribute name="authors" value="IT_PARK"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-03 03:10:37 Abetdankeyin"/>
+        <attribute name="created" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMi0wMzswMzowMToyMiBBYmV0ZGFua2V5aW47MzM3Nw=="/>
+        <attribute name="edited" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMi0wMzswMzoxMDozNyBBYmV0ZGFua2V5aW47MTszNDkx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i, p" type="Integer" array="False" size=""/>
+            <output expression="&quot;sonni kiriting&quot;" newline="True"/>
+            <input variable="n"/>
+            <assign variable="p" expression="1"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <assign variable="p" expression="p*i"/>
+            </for>
+            <output expression="&quot;faktarial&quot;&amp;p" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

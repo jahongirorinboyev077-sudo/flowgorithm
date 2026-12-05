@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="doston"/>
+        <attribute name="authors" value="IT_PARK"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-28 04:33:05 Abetdankeyin"/>
+        <attribute name="created" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0yODswNDoyNDoyOCBBYmV0ZGFua2V5aW47MzM5NQ=="/>
+        <attribute name="edited" value="SVRfUEFSSztBV09LVVo7MjAyNi0xMS0yODswNDozMzowNSBBYmV0ZGFua2V5aW47MTszNDk4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ism" type="String" array="False" size=""/>
+            <declare name="yosh" type="Integer" array="False" size=""/>
+            <declare name="kirishruxsati" type="Boolean" array="False" size=""/>
+            <output expression="&quot;ism&quot;" newline="True"/>
+            <input variable="ism"/>
+            <output expression="&quot;yosh&quot;" newline="True"/>
+            <input variable="yosh"/>
+            <assign variable="kirishruxsati" expression="yosh&gt;=16"/>
+            <if expression="kirishruxsati">
+                <then>
+                    <output expression="&quot;kiring marhamat&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;kira olmaysiz&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
